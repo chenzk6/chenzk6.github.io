@@ -1,13 +1,86 @@
 [
   {
+    "owner": "Niko1221",
+    "name": "Strata",
+    "url": "https://github.com/Niko1221/Strata",
+    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "language": "C++",
+    "stars": 55191,
+    "starsGained": 1170,
+    "forks": 6369,
+    "topics": [],
+    "category": "工具"
+  },
+  {
+    "owner": "bitcoin",
+    "name": "bitcoin",
+    "url": "https://github.com/bitcoin/bitcoin",
+    "description": "Bitcoin Core integration/staging tree",
+    "language": "C++",
+    "stars": 91930,
+    "starsGained": 276,
+    "forks": 39787,
+    "topics": [
+      "bitcoin",
+      "c-plus-plus",
+      "p2p",
+      "cryptocurrency",
+      "cryptography"
+    ],
+    "category": "安全"
+  },
+  {
+    "owner": "andrewyng",
+    "name": "openworker",
+    "url": "https://github.com/andrewyng/openworker",
+    "description": "",
+    "language": "Python",
+    "stars": 21715,
+    "starsGained": 427,
+    "forks": 3206,
+    "topics": [],
+    "category": "AI/ML"
+  },
+  {
+    "owner": "jundot",
+    "name": "omlx",
+    "url": "https://github.com/jundot/omlx",
+    "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "language": "Python",
+    "stars": 24874,
+    "starsGained": 306,
+    "forks": 2475,
+    "topics": [
+      "apple-silicon",
+      "inference-server",
+      "llm",
+      "macos",
+      "mlx",
+      "openai-api"
+    ],
+    "category": "AI/ML"
+  },
+  {
+    "owner": "jesdga95",
+    "name": "basalt",
+    "url": "https://github.com/jesdga95/basalt",
+    "description": "Local inference engine optimized for NVIDIA Blackwell",
+    "language": "C++",
+    "stars": 3695,
+    "starsGained": 304,
+    "forks": 697,
+    "topics": [],
+    "category": "工具"
+  },
+  {
     "owner": "Infisical",
     "name": "infisical",
     "url": "https://github.com/Infisical/infisical",
     "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
     "language": "TypeScript",
-    "stars": 32181,
-    "starsGained": 499,
-    "forks": 2736,
+    "stars": 32794,
+    "starsGained": 702,
+    "forks": 2848,
     "topics": [
       "environment-variables",
       "secret-management",
@@ -33,22 +106,36 @@
     "category": "安全"
   },
   {
-    "owner": "jundot",
-    "name": "omlx",
-    "url": "https://github.com/jundot/omlx",
-    "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-    "language": "Python",
-    "stars": 24573,
-    "starsGained": 81,
-    "forks": 2364,
+    "owner": "ChromeDevTools",
+    "name": "chrome-devtools-mcp",
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "description": "Chrome DevTools for coding agents",
+    "language": "TypeScript",
+    "stars": 61550,
+    "starsGained": 405,
+    "forks": 5153,
     "topics": [
-      "apple-silicon",
-      "inference-server",
-      "llm",
-      "macos",
-      "mlx",
-      "openai-api"
+      "mcp-server",
+      "puppeteer",
+      "chrome-devtools",
+      "browser",
+      "chrome",
+      "debugging",
+      "devtools",
+      "mcp"
     ],
+    "category": "AI/ML"
+  },
+  {
+    "owner": "RinDig",
+    "name": "icm-architect",
+    "url": "https://github.com/RinDig/icm-architect",
+    "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+    "language": "Python",
+    "stars": 7790,
+    "starsGained": 2723,
+    "forks": 711,
+    "topics": [],
     "category": "AI/ML"
   },
   {
@@ -57,9 +144,9 @@
     "url": "https://github.com/unslothai/unsloth",
     "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
     "language": "Python",
-    "stars": 81367,
-    "starsGained": 181,
-    "forks": 7684,
+    "stars": 81859,
+    "starsGained": 476,
+    "forks": 7792,
     "topics": [
       "fine-tuning",
       "llama",
@@ -85,82 +172,14 @@
     "category": "AI/ML"
   },
   {
-    "owner": "mattpocock",
-    "name": "skills",
-    "url": "https://github.com/mattpocock/skills",
-    "description": "Skills for Real Engineers. Straight from my .agents directory.",
-    "language": "Shell",
-    "stars": 340776,
-    "starsGained": 1125,
-    "forks": 28914,
-    "topics": [],
-    "category": "DevOps"
-  },
-  {
-    "owner": "bitcoin",
-    "name": "bitcoin",
-    "url": "https://github.com/bitcoin/bitcoin",
-    "description": "Bitcoin Core integration/staging tree",
-    "language": "C++",
-    "stars": 91382,
-    "starsGained": 307,
-    "forks": 39668,
-    "topics": [
-      "bitcoin",
-      "c-plus-plus",
-      "p2p",
-      "cryptocurrency",
-      "cryptography"
-    ],
-    "category": "安全"
-  },
-  {
-    "owner": "Niko1221",
-    "name": "Strata",
-    "url": "https://github.com/Niko1221/Strata",
-    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-    "language": "C++",
-    "stars": 52411,
-    "starsGained": 804,
-    "forks": 6064,
-    "topics": [],
-    "category": "工具"
-  },
-  {
-    "owner": "ggml-org",
-    "name": "llama.cpp",
-    "url": "https://github.com/ggml-org/llama.cpp",
-    "description": "LLM inference in C/C++",
-    "language": "C++",
-    "stars": 137770,
-    "starsGained": 173,
-    "forks": 26696,
-    "topics": [
-      "ggml"
-    ],
-    "category": "工具"
-  },
-  {
-    "owner": "cursor",
-    "name": "plugins",
-    "url": "https://github.com/cursor/plugins",
-    "description": "Cursor plugin specification and official plugins",
-    "language": "TypeScript",
-    "stars": 21990,
-    "starsGained": 274,
-    "forks": 2769,
-    "topics": [],
-    "category": "前端"
-  },
-  {
     "owner": "thesysdev",
     "name": "openui",
     "url": "https://github.com/thesysdev/openui",
     "description": "The Open Standard for Generative UI",
     "language": "TypeScript",
-    "stars": 18571,
-    "starsGained": 964,
-    "forks": 1353,
+    "stars": 19888,
+    "starsGained": 1056,
+    "forks": 1511,
     "topics": [
       "agents",
       "generative-ui",
@@ -176,81 +195,14 @@
     "category": "AI/ML"
   },
   {
-    "owner": "Alishahryar1",
-    "name": "free-claude-code",
-    "url": "https://github.com/Alishahryar1/free-claude-code",
-    "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-    "language": "Python",
-    "stars": 77553,
-    "starsGained": 397,
-    "forks": 12117,
-    "topics": [],
-    "category": "AI/ML"
-  },
-  {
-    "owner": "figma",
-    "name": "mcp-server-guide",
-    "url": "https://github.com/figma/mcp-server-guide",
-    "description": "A guide on how to use the Figma MCP server",
-    "language": "Python",
-    "stars": 2460,
-    "starsGained": 14,
-    "forks": 309,
-    "topics": [],
-    "category": "AI/ML"
-  },
-  {
-    "owner": "ChromeDevTools",
-    "name": "chrome-devtools-mcp",
-    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-    "description": "Chrome DevTools for coding agents",
-    "language": "TypeScript",
-    "stars": 61114,
-    "starsGained": 345,
-    "forks": 5053,
-    "topics": [
-      "mcp-server",
-      "puppeteer",
-      "chrome-devtools",
-      "browser",
-      "chrome",
-      "debugging",
-      "devtools",
-      "mcp"
-    ],
-    "category": "AI/ML"
-  },
-  {
-    "owner": "VoltAgent",
-    "name": "awesome-design-md",
-    "url": "https://github.com/VoltAgent/awesome-design-md",
-    "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-    "language": "",
-    "stars": 135229,
-    "starsGained": 1600,
-    "forks": 14856,
-    "topics": [
-      "awesome-list",
-      "design-md",
-      "design-system",
-      "landing-page",
-      "design-tokens",
-      "figma",
-      "vibe-coding",
-      "vibe-design",
-      "vibecoding"
-    ],
-    "category": "前端"
-  },
-  {
     "owner": "ArnasDon",
     "name": "wacrm",
     "url": "https://github.com/ArnasDon/wacrm",
     "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
     "language": "TypeScript",
-    "stars": 3362,
-    "starsGained": 167,
-    "forks": 7376,
+    "stars": 3754,
+    "starsGained": 357,
+    "forks": 7555,
     "topics": [
       "crm",
       "nextjs",
@@ -270,5 +222,30 @@
       "whatsapp-crm"
     ],
     "category": "前端"
+  },
+  {
+    "owner": "BitterSecurity",
+    "name": "Decepticon",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "language": "Python",
+    "stars": 8143,
+    "starsGained": 73,
+    "forks": 1636,
+    "topics": [
+      "agent",
+      "ai",
+      "cybersecurity",
+      "hacking",
+      "langchain",
+      "langgraph",
+      "llm",
+      "generative-ai",
+      "pentesting",
+      "pentest",
+      "ai-penetration-testing",
+      "autonomous-exploit-testing"
+    ],
+    "category": "AI/ML"
   }
 ]
