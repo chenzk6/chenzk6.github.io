@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-23T07:17:08+00:00",
+  "updatedAt": "2026-12-24T07:27:43+00:00",
   "risingSinceDays": 30,
   "counts": {
-    "daily": 20,
-    "weekly": 16,
+    "daily": 23,
+    "weekly": 14,
     "rising": 50,
     "hot": 50
   }
