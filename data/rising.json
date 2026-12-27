@@ -5,9 +5,9 @@
     "url": "https://github.com/walidboulanouar/freefall",
     "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "language": "Python",
-    "stars": 43864,
+    "stars": 44800,
     "starsGained": 0,
-    "forks": 7285,
+    "forks": 7397,
     "topics": [
       "ai-agent",
       "claude",
@@ -36,9 +36,9 @@
     "url": "https://github.com/wrong-nebula/sculta",
     "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
     "language": "Rust",
-    "stars": 38764,
+    "stars": 39765,
     "starsGained": 0,
-    "forks": 2992,
+    "forks": 3071,
     "topics": [
       "3d",
       "3mf",
@@ -57,9 +57,9 @@
     "url": "https://github.com/anthropics/rattle",
     "description": "",
     "language": "Rust",
-    "stars": 33326,
+    "stars": 33622,
     "starsGained": 0,
-    "forks": 2822,
+    "forks": 2861,
     "topics": [],
     "category": "工具"
   },
@@ -69,9 +69,9 @@
     "url": "https://github.com/the-shop/mitnc",
     "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
     "language": "",
-    "stars": 24854,
+    "stars": 25285,
     "starsGained": 0,
-    "forks": 701,
+    "forks": 723,
     "topics": [],
     "category": "其他"
   },
@@ -81,9 +81,9 @@
     "url": "https://github.com/tiann/iDroid",
     "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
     "language": "C++",
-    "stars": 21221,
+    "stars": 21745,
     "starsGained": 0,
-    "forks": 2372,
+    "forks": 2438,
     "topics": [
       "android",
       "homeview",
@@ -102,9 +102,9 @@
     "url": "https://github.com/LewisOrton/tailremote",
     "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
     "language": "C",
-    "stars": 16886,
+    "stars": 17778,
     "starsGained": 0,
-    "forks": 1443,
+    "forks": 1497,
     "topics": [
       "hevc",
       "hyprland",
@@ -128,16 +128,15 @@
     "url": "https://github.com/anomalyco/blood",
     "description": "A stupidly fast language for building anything.",
     "language": "C",
-    "stars": 12214,
+    "stars": 14287,
     "starsGained": 0,
-    "forks": 450,
+    "forks": 569,
     "topics": [
       "blood",
       "cli",
       "compiler",
       "programming-language",
-      "refinement-types",
-      "systems-programming"
+      "refinement-types"
     ],
     "category": "工具"
   },
@@ -147,31 +146,10 @@
     "url": "https://github.com/jonathanmuller/NoModem",
     "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
     "language": "C",
-    "stars": 11743,
+    "stars": 11952,
     "starsGained": 0,
-    "forks": 1590,
+    "forks": 1633,
     "topics": [],
-    "category": "工具"
-  },
-  {
-    "owner": "nvdriver",
-    "name": "nvdriver",
-    "url": "https://github.com/nvdriver/nvdriver",
-    "description": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
-    "language": "Rust",
-    "stars": 10416,
-    "starsGained": 0,
-    "forks": 1319,
-    "topics": [
-      "cuda",
-      "drm",
-      "gpu-driver",
-      "linux-kernel",
-      "nvidia",
-      "open-source-driver",
-      "rust",
-      "vulkan"
-    ],
     "category": "工具"
   },
   {
@@ -180,9 +158,9 @@
     "url": "https://github.com/HKUDS/Game-Anything",
     "description": "Game-Anything: Play Games. Learn Anything",
     "language": "JavaScript",
-    "stars": 9474,
+    "stars": 9584,
     "starsGained": 0,
-    "forks": 939,
+    "forks": 952,
     "topics": [
       "agentic-ai",
       "ai-agents",
@@ -198,40 +176,14 @@
     "category": "AI/ML"
   },
   {
-    "owner": "51bodila",
-    "name": "all-uncensored-ai",
-    "url": "https://github.com/51bodila/all-uncensored-ai",
-    "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-    "language": "Python",
-    "stars": 8720,
-    "starsGained": 0,
-    "forks": 981,
-    "topics": [
-      "abliterated",
-      "cli",
-      "gguf",
-      "llm",
-      "local-ai",
-      "local-llm",
-      "offline-ai",
-      "ollama",
-      "privacy",
-      "python",
-      "self-hosted",
-      "uncensored",
-      "uncensored-ai"
-    ],
-    "category": "工具"
-  },
-  {
     "owner": "saadkamal",
     "name": "opensky",
     "url": "https://github.com/saadkamal/opensky",
     "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
     "language": "JavaScript",
-    "stars": 8604,
+    "stars": 8967,
     "starsGained": 0,
-    "forks": 1302,
+    "forks": 1347,
     "topics": [
       "ai-agent",
       "chatgpt",
@@ -257,14 +209,40 @@
     "category": "AI/ML"
   },
   {
+    "owner": "51bodila",
+    "name": "all-uncensored-ai",
+    "url": "https://github.com/51bodila/all-uncensored-ai",
+    "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+    "language": "Python",
+    "stars": 8811,
+    "starsGained": 0,
+    "forks": 988,
+    "topics": [
+      "abliterated",
+      "cli",
+      "gguf",
+      "llm",
+      "local-ai",
+      "local-llm",
+      "offline-ai",
+      "ollama",
+      "privacy",
+      "python",
+      "self-hosted",
+      "uncensored",
+      "uncensored-ai"
+    ],
+    "category": "工具"
+  },
+  {
     "owner": "mxhm11cr",
     "name": "WSM",
     "url": "https://github.com/mxhm11cr/WSM",
     "description": "Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
     "language": "C++",
-    "stars": 8550,
+    "stars": 8611,
     "starsGained": 0,
-    "forks": 558,
+    "forks": 569,
     "topics": [],
     "category": "工具"
   },
@@ -274,9 +252,9 @@
     "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
     "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
     "language": "Python",
-    "stars": 8129,
+    "stars": 8253,
     "starsGained": 0,
-    "forks": 408,
+    "forks": 428,
     "topics": [
       "llama-cpp",
       "local-ai",
@@ -296,21 +274,21 @@
     "url": "https://github.com/azakhary/humanoit",
     "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
     "language": "JavaScript",
-    "stars": 7879,
+    "stars": 8100,
     "starsGained": 0,
-    "forks": 1153,
+    "forks": 1184,
     "topics": [],
     "category": "前端"
   },
   {
-    "owner": "sai2fast",
-    "name": "zword",
-    "url": "https://github.com/sai2fast/zword",
-    "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+    "owner": "fursonek",
+    "name": "smooth",
+    "url": "https://github.com/fursonek/smooth",
+    "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
     "language": "Rust",
-    "stars": 6609,
+    "stars": 6884,
     "starsGained": 0,
-    "forks": 825,
+    "forks": 691,
     "topics": [],
     "category": "工具"
   },
@@ -320,9 +298,9 @@
     "url": "https://github.com/doorlessai/explainer-video",
     "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
     "language": "HTML",
-    "stars": 6535,
+    "stars": 6844,
     "starsGained": 0,
-    "forks": 1032,
+    "forks": 1085,
     "topics": [
       "agent-skills",
       "claude-code",
@@ -348,14 +326,26 @@
     "category": "AI/ML"
   },
   {
+    "owner": "sai2fast",
+    "name": "zword",
+    "url": "https://github.com/sai2fast/zword",
+    "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+    "language": "Rust",
+    "stars": 6759,
+    "starsGained": 0,
+    "forks": 849,
+    "topics": [],
+    "category": "工具"
+  },
+  {
     "owner": "lymvista",
     "name": "DeskDive",
     "url": "https://github.com/lymvista/DeskDive",
     "description": "Native Rust alternative to OpenAI Skydive (<= 21 MiB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, any model + MCP.",
     "language": "Rust",
-    "stars": 6404,
+    "stars": 6579,
     "starsGained": 0,
-    "forks": 731,
+    "forks": 747,
     "topics": [
       "claude-code",
       "codex",
@@ -386,9 +376,9 @@
     "url": "https://github.com/future-agi/omega",
     "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
     "language": "TypeScript",
-    "stars": 5973,
+    "stars": 6364,
     "starsGained": 0,
-    "forks": 133,
+    "forks": 138,
     "topics": [
       "agent-framework",
       "ai-agents",
@@ -402,14 +392,26 @@
     "category": "AI/ML"
   },
   {
+    "owner": "yetone",
+    "name": "alma",
+    "url": "https://github.com/yetone/alma",
+    "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+    "language": "Go",
+    "stars": 6331,
+    "starsGained": 0,
+    "forks": 1008,
+    "topics": [],
+    "category": "后端"
+  },
+  {
     "owner": "Nwflower",
     "name": "Reims-Go",
     "url": "https://github.com/Nwflower/Reims-Go",
     "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
     "language": "Go",
-    "stars": 5567,
+    "stars": 5673,
     "starsGained": 0,
-    "forks": 455,
+    "forks": 461,
     "topics": [
       "golang",
       "gpu-acceleration",
@@ -425,41 +427,14 @@
     "category": "后端"
   },
   {
-    "owner": "yetone",
-    "name": "alma",
-    "url": "https://github.com/yetone/alma",
-    "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-    "language": "Go",
-    "stars": 5437,
-    "starsGained": 0,
-    "forks": 879,
-    "topics": [],
-    "category": "后端"
-  },
-  {
-    "owner": "RitOnchain",
-    "name": "awesome-claude-trading",
-    "url": "https://github.com/RitOnchain/awesome-claude-trading",
-    "description": "Curated list of awesome Claude trading resources.",
-    "language": "Python",
-    "stars": 4829,
-    "starsGained": 0,
-    "forks": 711,
-    "topics": [
-      "algorithmic-trading",
-      "claude"
-    ],
-    "category": "AI/ML"
-  },
-  {
     "owner": "21ar",
     "name": "open-ui",
     "url": "https://github.com/21ar/open-ui",
     "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
     "language": "Python",
-    "stars": 4747,
+    "stars": 5060,
     "starsGained": 0,
-    "forks": 487,
+    "forks": 509,
     "topics": [],
     "category": "AI/ML"
   },
@@ -469,9 +444,9 @@
     "url": "https://github.com/codeWithNitish01/OpenUltron",
     "description": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.",
     "language": "Python",
-    "stars": 4531,
+    "stars": 5007,
     "starsGained": 0,
-    "forks": 719,
+    "forks": 789,
     "topics": [
       "ai-agent",
       "ai-assistant",
@@ -497,12 +472,27 @@
     "category": "AI/ML"
   },
   {
+    "owner": "RitOnchain",
+    "name": "awesome-claude-trading",
+    "url": "https://github.com/RitOnchain/awesome-claude-trading",
+    "description": "Curated list of awesome Claude trading resources.",
+    "language": "Python",
+    "stars": 4839,
+    "starsGained": 0,
+    "forks": 714,
+    "topics": [
+      "algorithmic-trading",
+      "claude"
+    ],
+    "category": "AI/ML"
+  },
+  {
     "owner": "mrnote-ai",
     "name": "MRNote",
     "url": "https://github.com/mrnote-ai/MRNote",
     "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
     "language": "TypeScript",
-    "stars": 4361,
+    "stars": 4506,
     "starsGained": 0,
     "forks": 273,
     "topics": [
@@ -530,45 +520,14 @@
     "category": "AI/ML"
   },
   {
-    "owner": "openai",
-    "name": "mcpfs",
-    "url": "https://github.com/openai/mcpfs",
-    "description": "MCP Filesystem Tools",
-    "language": "Rust",
-    "stars": 4254,
-    "starsGained": 0,
-    "forks": 243,
-    "topics": [],
-    "category": "工具"
-  },
-  {
-    "owner": "51bodila",
-    "name": "quant-trading-math",
-    "url": "https://github.com/51bodila/quant-trading-math",
-    "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-    "language": "Python",
-    "stars": 4183,
-    "starsGained": 0,
-    "forks": 907,
-    "topics": [
-      "algorithmic-trading",
-      "black-scholes",
-      "python",
-      "quant",
-      "quant-interview",
-      "quantitative-finance"
-    ],
-    "category": "AI/ML"
-  },
-  {
     "owner": "Bndrwe",
     "name": "bob",
     "url": "https://github.com/Bndrwe/bob",
     "description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
     "language": "Python",
-    "stars": 4164,
+    "stars": 4298,
     "starsGained": 0,
-    "forks": 379,
+    "forks": 391,
     "topics": [
       "3d",
       "agents",
@@ -584,14 +543,45 @@
     "category": "AI/ML"
   },
   {
+    "owner": "openai",
+    "name": "mcpfs",
+    "url": "https://github.com/openai/mcpfs",
+    "description": "MCP Filesystem Tools",
+    "language": "Rust",
+    "stars": 4275,
+    "starsGained": 0,
+    "forks": 245,
+    "topics": [],
+    "category": "工具"
+  },
+  {
+    "owner": "51bodila",
+    "name": "quant-trading-math",
+    "url": "https://github.com/51bodila/quant-trading-math",
+    "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+    "language": "Python",
+    "stars": 4185,
+    "starsGained": 0,
+    "forks": 907,
+    "topics": [
+      "algorithmic-trading",
+      "black-scholes",
+      "python",
+      "quant",
+      "quant-interview",
+      "quantitative-finance"
+    ],
+    "category": "AI/ML"
+  },
+  {
     "owner": "Misakago",
     "name": "langcore-live2d-studio",
     "url": "https://github.com/Misakago/langcore-live2d-studio",
     "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
     "language": "TypeScript",
-    "stars": 4082,
+    "stars": 4129,
     "starsGained": 0,
-    "forks": 475,
+    "forks": 480,
     "topics": [
       "2d-animation",
       "agent-skills",
@@ -615,28 +605,44 @@
     "category": "AI/ML"
   },
   {
+    "owner": "GuangYiDing",
+    "name": "OPPO-Pad-Mini-macOS-Release",
+    "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+    "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+    "language": "C++",
+    "stars": 3987,
+    "starsGained": 0,
+    "forks": 588,
+    "topics": [],
+    "category": "工具"
+  },
+  {
     "owner": "QwenLM",
     "name": "Qwen-SVG",
     "url": "https://github.com/QwenLM/Qwen-SVG",
     "description": "",
     "language": "",
-    "stars": 3933,
+    "stars": 3942,
     "starsGained": 0,
     "forks": 197,
     "topics": [],
     "category": "其他"
   },
   {
-    "owner": "GuangYiDing",
-    "name": "OPPO-Pad-Mini-macOS-Release",
-    "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-    "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
-    "language": "C++",
-    "stars": 3822,
+    "owner": "cloudspannerecosystem",
+    "name": "spannercg",
+    "url": "https://github.com/cloudspannerecosystem/spannercg",
+    "description": "Spanner Code Graph empowers coding agents with enterprise codebase context.",
+    "language": "TypeScript",
+    "stars": 3887,
     "starsGained": 0,
-    "forks": 570,
-    "topics": [],
-    "category": "工具"
+    "forks": 207,
+    "topics": [
+      "code-graph",
+      "code-graphs",
+      "spanner-graph"
+    ],
+    "category": "前端"
   },
   {
     "owner": "ibelick",
@@ -644,7 +650,7 @@
     "url": "https://github.com/ibelick/skills",
     "description": "Making things with agents.",
     "language": "JavaScript",
-    "stars": 3822,
+    "stars": 3839,
     "starsGained": 0,
     "forks": 174,
     "topics": [
@@ -653,14 +659,36 @@
     "category": "前端"
   },
   {
+    "owner": "NVlabs",
+    "name": "nanolize",
+    "url": "https://github.com/NVlabs/nanolize",
+    "description": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
+    "language": "Python",
+    "stars": 3835,
+    "starsGained": 0,
+    "forks": 283,
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "code2video",
+      "codex",
+      "coding-agents",
+      "harness-engineering",
+      "llm",
+      "mcp",
+      "token-efficiency"
+    ],
+    "category": "AI/ML"
+  },
+  {
     "owner": "anshpay",
     "name": "simbox",
     "url": "https://github.com/anshpay/simbox",
     "description": "Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.",
     "language": "Python",
-    "stars": 3787,
+    "stars": 3789,
     "starsGained": 0,
-    "forks": 342,
+    "forks": 344,
     "topics": [
       "apple",
       "devtools",
@@ -678,42 +706,14 @@
     "category": "DevOps"
   },
   {
-    "owner": "cloudspannerecosystem",
-    "name": "spannercg",
-    "url": "https://github.com/cloudspannerecosystem/spannercg",
-    "description": "Spanner Code Graph empowers coding agents with enterprise codebase context.",
-    "language": "TypeScript",
-    "stars": 3759,
-    "starsGained": 0,
-    "forks": 201,
-    "topics": [
-      "code-graph",
-      "code-graphs",
-      "spanner-graph"
-    ],
-    "category": "前端"
-  },
-  {
-    "owner": "fursonek",
-    "name": "smooth",
-    "url": "https://github.com/fursonek/smooth",
-    "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-    "language": "Rust",
-    "stars": 3654,
-    "starsGained": 0,
-    "forks": 322,
-    "topics": [],
-    "category": "工具"
-  },
-  {
     "owner": "xikhar",
     "name": "pixelcore",
     "url": "https://github.com/xikhar/pixelcore",
     "description": "An Agent Skill for making pixel art games and animations",
     "language": "JavaScript",
-    "stars": 3643,
+    "stars": 3730,
     "starsGained": 0,
-    "forks": 275,
+    "forks": 284,
     "topics": [],
     "category": "前端"
   },
@@ -723,9 +723,9 @@
     "url": "https://github.com/MiniMax-AI/MFlashKV",
     "description": "",
     "language": "C++",
-    "stars": 3486,
+    "stars": 3505,
     "starsGained": 0,
-    "forks": 384,
+    "forks": 388,
     "topics": [],
     "category": "工具"
   },
@@ -735,9 +735,9 @@
     "url": "https://github.com/Covex-Code/covex-neuron",
     "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
     "language": "Python",
-    "stars": 3439,
+    "stars": 3435,
     "starsGained": 0,
-    "forks": 1765,
+    "forks": 1760,
     "topics": [
       "aws-trainium",
       "llm-inference",
@@ -755,9 +755,9 @@
     "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
     "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
     "language": "Python",
-    "stars": 3413,
+    "stars": 3432,
     "starsGained": 0,
-    "forks": 413,
+    "forks": 415,
     "topics": [
       "awesome-list",
       "free-llm-api"
@@ -770,9 +770,9 @@
     "url": "https://github.com/stencil-hq/tern",
     "description": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
     "language": "Rust",
-    "stars": 3320,
+    "stars": 3374,
     "starsGained": 0,
-    "forks": 358,
+    "forks": 374,
     "topics": [
       "ai-agents",
       "cross-platform",
@@ -787,26 +787,16 @@
     "category": "AI/ML"
   },
   {
-    "owner": "NVlabs",
-    "name": "nanolize",
-    "url": "https://github.com/NVlabs/nanolize",
-    "description": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
-    "language": "Python",
-    "stars": 3146,
+    "owner": "anomalyco",
+    "name": "bloodshot",
+    "url": "https://github.com/anomalyco/bloodshot",
+    "description": "A code-first film studio written in Blood",
+    "language": "C",
+    "stars": 3368,
     "starsGained": 0,
-    "forks": 228,
-    "topics": [
-      "ai-agents",
-      "claude-code",
-      "code2video",
-      "codex",
-      "coding-agents",
-      "harness-engineering",
-      "llm",
-      "mcp",
-      "token-efficiency"
-    ],
-    "category": "AI/ML"
+    "forks": 151,
+    "topics": [],
+    "category": "工具"
   },
   {
     "owner": "sfumato-ai",
@@ -814,9 +804,9 @@
     "url": "https://github.com/sfumato-ai/tela",
     "description": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 3 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5",
     "language": "C++",
-    "stars": 3063,
+    "stars": 3131,
     "starsGained": 0,
-    "forks": 341,
+    "forks": 350,
     "topics": [
       "attention",
       "blackwell",
@@ -842,38 +832,26 @@
     "category": "工具"
   },
   {
-    "owner": "petergpt",
-    "name": "cpp-3d-styles",
-    "url": "https://github.com/petergpt/cpp-3d-styles",
-    "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
-    "language": "C++",
-    "stars": 2990,
-    "starsGained": 0,
-    "forks": 414,
-    "topics": [],
-    "category": "工具"
-  },
-  {
     "owner": "PycKamil",
     "name": "skyfall",
     "url": "https://github.com/PycKamil/skyfall",
     "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
     "language": "Swift",
-    "stars": 2970,
+    "stars": 3096,
     "starsGained": 0,
-    "forks": 214,
+    "forks": 236,
     "topics": [],
     "category": "移动端"
   },
   {
-    "owner": "QwinkleTee",
-    "name": "fastsh",
-    "url": "https://github.com/QwinkleTee/fastsh",
-    "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
-    "language": "Rust",
-    "stars": 2889,
+    "owner": "petergpt",
+    "name": "cpp-3d-styles",
+    "url": "https://github.com/petergpt/cpp-3d-styles",
+    "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+    "language": "C++",
+    "stars": 3073,
     "starsGained": 0,
-    "forks": 204,
+    "forks": 429,
     "topics": [],
     "category": "工具"
   },
@@ -883,9 +861,9 @@
     "url": "https://github.com/DEEIX-AI/cpui",
     "description": "Native desktop apps in Rust, rendered on the CPU.",
     "language": "Rust",
-    "stars": 2885,
+    "stars": 2931,
     "starsGained": 0,
-    "forks": 175,
+    "forks": 178,
     "topics": [
       "cpui",
       "framework",
@@ -903,11 +881,23 @@
     "url": "https://github.com/emberian/swarmholler",
     "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
     "language": "Python",
-    "stars": 2854,
+    "stars": 2901,
     "starsGained": 0,
-    "forks": 323,
+    "forks": 329,
     "topics": [],
     "category": "AI/ML"
+  },
+  {
+    "owner": "QwinkleTee",
+    "name": "fastsh",
+    "url": "https://github.com/QwinkleTee/fastsh",
+    "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+    "language": "Rust",
+    "stars": 2896,
+    "starsGained": 0,
+    "forks": 204,
+    "topics": [],
+    "category": "工具"
   },
   {
     "owner": "SirilLM",
@@ -915,7 +905,7 @@
     "url": "https://github.com/SirilLM/siri-llm",
     "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
     "language": "JavaScript",
-    "stars": 2815,
+    "stars": 2859,
     "starsGained": 0,
     "forks": 323,
     "topics": [],
@@ -927,9 +917,9 @@
     "url": "https://github.com/erkamyaman/sleepytoken",
     "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "language": "Rust",
-    "stars": 2777,
+    "stars": 2829,
     "starsGained": 0,
-    "forks": 254,
+    "forks": 262,
     "topics": [
       "ai",
       "ai-agents",
@@ -949,21 +939,21 @@
     "category": "AI/ML"
   },
   {
-    "owner": "cvhris144",
-    "name": "uncensored-ai-photo-video-generators",
-    "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
-    "description": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
-    "language": "",
-    "stars": 2661,
+    "owner": "yzddmr6",
+    "name": "onepluspad-2pro-macos",
+    "url": "https://github.com/yzddmr6/onepluspad-2pro-macos",
+    "description": "在一加平板 2 Pro（骁龙 8 至尊版）上原生运行 macOS · Native macOS on the OnePlus Pad 2 Pro (Snapdragon 8 Elite)",
+    "language": "C++",
+    "stars": 2788,
     "starsGained": 0,
-    "forks": 8,
+    "forks": 347,
     "topics": [
-      "ai-chatbot",
-      "ai-girlfriend",
-      "ai-girlfriend-chatbot",
-      "chatbots",
-      "uncensored-ai-image-video-generator"
+      "macos",
+      "oneplus-pad",
+      "sm8750",
+      "unixnu",
+      "xnu"
     ],
-    "category": "其他"
+    "category": "工具"
   }
 ]
